@@ -1,6 +1,6 @@
 Welcome to Lavishta 👋
 
-Lavishta is a modern e-commerce brand focused on delivering quality beauty, skincare, and lifestyle products with a seamless customer experience.
+Lavishta.com is a modern e-commerce brand focused on delivering quality beauty, skincare, and lifestyle products with a seamless customer experience.
 
 🌐 Connect With Us
 
